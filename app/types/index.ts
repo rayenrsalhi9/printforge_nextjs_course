@@ -19,3 +19,8 @@ export type Model = {
   dateAdded: string
   image: string
 }
+
+export type Category = {
+  displayName: string
+  slug: string
+}
