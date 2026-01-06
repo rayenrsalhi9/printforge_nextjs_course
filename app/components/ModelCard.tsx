@@ -7,7 +7,7 @@ import { FaHeart } from "react-icons/fa6"
 export default function ModelCard({ model }: { model: Model }) {
   return (
     <div key={model.id} className="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-300 hover:scale-105">
-        <Link href={`/models/${model.id}`}>
+        <Link href={`/models/${model.id}`} prefetch={false}>
             <div className="relative w-full h-64">
                 <Image 
                 src={HeroImage} 
