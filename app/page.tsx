@@ -17,6 +17,7 @@ export default function Home() {
         <div className="mt-8">
           <Link
             href="/models"
+            prefetch={false}
             className="inline-block px-6 py-3 bg-indigo-600 text-white text-lg font-semibold rounded-lg shadow-md hover:bg-indigo-700 hover:shadow-lg focus:outline-none focus:ring-4 focus:ring-indigo-300 transition-all"
           >
             Explore Models
