@@ -4,10 +4,13 @@ export type ModelDetailsProps = {
   params: { id: string } 
 }
 
+export type CategoryModelsProps = {
+  params: { slug: string }
+}
+
 export type ModelsGridProps = { 
-  models: Model[], 
-  title: string, 
-  description: string 
+  title: string
+  models: Model[] 
 }
 
 export type Model = {
