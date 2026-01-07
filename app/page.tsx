@@ -4,7 +4,7 @@ import HeroImage from '@/public/hero.png';
 
 export default function Home() {
   return (
-    <main className="px-6 py-12 md:px-12 lg:px-20 min-h-[calc(100vh-105px)] flex flex-col-reverse md:flex-row items-center gap-8 md:gap-12">
+    <main className="px-6 md:px-12 lg:px-20 min-h-[calc(100vh-105px)] flex flex-col-reverse md:flex-row items-center gap-8 md:gap-12">
       {/* Text Section */}
       <section className="flex-1 text-center md:text-left">
         <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight text-gray-900">
