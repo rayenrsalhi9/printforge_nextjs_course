@@ -13,6 +13,10 @@ export type ModelsGridProps = {
   models: Model[] 
 }
 
+export type CategoriesLinksProps = {
+  categories: Category[]
+}
+
 export type Model = {
   id: number
   name: string
