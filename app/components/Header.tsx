@@ -19,7 +19,7 @@ export default function Header() {
         <Link 
           href="/models" 
           className={
-            pathname === "/models" 
+            pathname.startsWith("/models") 
             ? "text-lg text-indigo-600 border-b-2 border-indigo-600 font-medium transition-colors"
             : "text-lg text-gray-700 border-b-2 border-transparent hover:text-indigo-600 hover:border-indigo-600 font-medium transition-colors"
           }
