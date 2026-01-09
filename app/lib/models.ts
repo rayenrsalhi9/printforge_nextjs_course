@@ -1,10 +1,16 @@
 import models from '@/app/data/models.json'
 import type { Model } from '../types'
 
-export async function getModels(category = ''): Promise<Model[]> {
+export async function getModels(category = '', search = ''): Promise<Model[]> {
     let modelsArr = models
     if (category) {
         modelsArr = models.filter((model) => model.category === category)
+    }
+    if (search) {
+        modelsArr = modelsArr.filter((model) => 
+            model.name.toLowerCase().includes(search.toLowerCase()) 
+        || model.description.toLowerCase().includes(search.toLowerCase())
+    )
     }
     return modelsArr
 }

@@ -4,8 +4,13 @@ export type ModelDetailsProps = {
   params: { id: string } 
 }
 
+export type CategoryProps = {
+  searchParams: Promise<{ search?: string | undefined }>
+}
+
 export type CategoryModelsProps = {
   params: { slug: string }
+  searchParams: Promise<{ search?: string | undefined }>
 }
 
 export type ModelsGridProps = { 
