@@ -10,6 +10,7 @@ export default function SearchBox() {
             <input
                 name="search"
                 type="text"
+                autoComplete='off'
                 placeholder="Search a model..."
                 className="block w-full pl-10 pr-4 py-3 border border-gray-200 rounded-xl bg-white text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 focus:bg-indigo-50 transition-all duration-200 hover:border-gray-300"
             />
